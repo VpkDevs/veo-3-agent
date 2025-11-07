@@ -1,0 +1,11 @@
+# Python dependencies for Veo-3 Autonomous Agent
+
+# Core - No external dependencies required for basic agent
+# The core agent (veo3_agent_core.py) runs with Python standard library only
+
+# Optional - For REST API
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Optional - For enhanced functionality
+requests>=2.31.0  # For future web integrations
